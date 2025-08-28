@@ -1,2 +1,28 @@
 # Round-Robin-Arbiter
-A Round Robin Arbiter is a hardware arbitration circuit that allocates access to a shared resource (like a bus or memory) among multiple requesters in a fair manner. This design is widely used in SoCs, interconnects, and communication systems to balance fairness and performance.
+A **Round Robin Arbiter** is a digital hardware circuit that manages access to a shared resource (such as a bus, memory, or interconnect) among multiple requesters.  
+Unlike fixed-priority schemes, it rotates priority in a circular fashion, ensuring **fairness** (all requesters get served) and preventing **starvation**.  
+
+This design is commonly used in **SoCs, interconnects, and communication systems** where balanced performance and fairness are critical.
+
+## Features
+- Parameterized number of requestors (`N`).
+- Fair arbitration: rotates priority after each grant.
+- Supports simultaneous requests.
+- Resettable priority pointer.
+- Simple, synthesizable Verilog.
+
+## How it Works
+- At reset, requester `0` starts with the highest priority.
+- If multiple requesters are active, the arbiter grants access to the **current priority pointer**.
+- After a grant, the pointer **rotates** to the next requester.
+- This cycle repeats, ensuring fairness.
+
+### Example (4 requesters)
+If all 4 request continuously request, the grant sequence will be:  
+`R0 → R1 → R2 → R3 → R0 → ...`
+
+## ✍️ Author
+👤 Owais Ansari  
+Founder & CEO, [Pineapplix](https://github.com/your-pineapplix-link)  
+
+This is part of my personal exploration in **digital design, RTL coding, and IP development**. 
