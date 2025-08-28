@@ -21,8 +21,8 @@ This design is commonly used in **SoCs, interconnects, and communication systems
 If all 4 request continuously request, the grant sequence will be:  
 `R0 → R1 → R2 → R3 → R0 → ...`
 
-## ✍️ Author
-👤 Owais Ansari  
-Founder & CEO, [Pineapplix](https://github.com/your-pineapplix-link)  
+## Author
+  Owais Ansari  
+Founder & CEO, [Pineapplix](https://github.com/pineapplix)  
 
 This is part of my personal exploration in **digital design, RTL coding, and IP development**. 
