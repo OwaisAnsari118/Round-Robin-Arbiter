@@ -24,6 +24,8 @@ If all 4 request continuously request, the grant sequence will be:
 ## Waveform:
 <img width="660" height="231" alt="Screenshot 2025-09-15 213854" src="https://github.com/user-attachments/assets/1f652516-2a3a-45cf-8be7-dd2293b4ab26" />
 
+## Flowchart:
+<img width="242" height="431" alt="Screenshot 2025-09-15 215938" src="https://github.com/user-attachments/assets/d874b6cf-d0a2-414a-b410-4b94d4b59989" />
 
 ## Author
   Owais Ansari  
