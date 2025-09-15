@@ -21,6 +21,10 @@ This design is commonly used in **SoCs, interconnects, and communication systems
 If all 4 request continuously request, the grant sequence will be:  
 `R0 → R1 → R2 → R3 → R0 → ...`
 
+## Waveform:
+<img width="660" height="231" alt="Screenshot 2025-09-15 213854" src="https://github.com/user-attachments/assets/1f652516-2a3a-45cf-8be7-dd2293b4ab26" />
+
+
 ## Author
   Owais Ansari  
 Founder & CEO, [Pineapplix](https://github.com/pineapplix)  
